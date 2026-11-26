@@ -1,0 +1,1 @@
+{"Siri":{"ServiceDelivery":{"ResponseTimestamp":"2026-11-26T22:29:43.776Z","ProducerRef":"IVTR_HET","ResponseMessageIdentifier":"IVTR_HET:ResponseMessage:e1bbd409-9b13-4077-b173-839c08918b81:LOC:","StopMonitoringDelivery":[{"ResponseTimestamp":"2026-11-26T22:29:43.777Z","Version":"2.0","Status":"true","MonitoredStopVisit":[],"StopLineNotice":[],"ServiceException":[]}]}}}

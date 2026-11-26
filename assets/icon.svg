@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+ <g fill="none" stroke="#2E86DE" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"><rect x="156" y="96" width="200" height="220" rx="44"/><path d="M156 206 L356 206 M196 382 L226 316 M316 382 L286 316"/></g>
+ <g fill="#2E86DE"><circle cx="206" cy="262" r="18"/><circle cx="306" cy="262" r="18"/></g>
+ <text x="256" y="478" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-weight="500" font-size="30" letter-spacing="2" fill="#2E86DE" fill-opacity="0.75">by Roman</text>
+</svg>
